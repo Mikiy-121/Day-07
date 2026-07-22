@@ -1,3 +1,4 @@
+#Q2
 import time
 
 account_numbers = [f"ACC{i}" for i in range(100_000)]
